@@ -87,7 +87,6 @@ final readonly class CleanupHelper
 
         foreach ($finder->files()->in('/etc/nginx/certs/')->name('*.key') as $keyFile) {
             $crtFile = preg_replace('#(\.key)$#', '.crt', $keyFile->getPathname());
-            assert(is_string($crtFile));
             if (file_exists($crtFile)) {
                 continue;
             }
