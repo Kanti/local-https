@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "43efbf78475d754cc009ba263d426c4b",
+    "content-hash": "a25a4b4c49483c736b4969638ad50372",
     "packages": [
         {
             "name": "psr/container",
@@ -6395,16 +6395,16 @@
         },
         {
             "name": "pluswerk/grumphp-config",
-            "version": "12.0.0",
+            "version": "12.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/andersundsehr/grumphp-config.git",
-                "reference": "74239e17e0912f434733108cd662a296dc2f9b95"
+                "reference": "01a25bb80943662ddad2c469d084411885216b51"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/andersundsehr/grumphp-config/zipball/74239e17e0912f434733108cd662a296dc2f9b95",
-                "reference": "74239e17e0912f434733108cd662a296dc2f9b95",
+                "url": "https://api.github.com/repos/andersundsehr/grumphp-config/zipball/01a25bb80943662ddad2c469d084411885216b51",
+                "reference": "01a25bb80943662ddad2c469d084411885216b51",
                 "shasum": ""
             },
             "require": {
@@ -6425,10 +6425,13 @@
                 "phpstan/phpstan-phpunit": "^2.1.3",
                 "pluswerk/grumphp-bom-task": "^12.0.0",
                 "pluswerk/grumphp-xliff-task": "^12.0.0",
-                "rector/rector": "~2.8.0",
+                "rector/rector": "^2.8.0",
                 "spaze/phpstan-disallowed-calls": "^4.15.1",
                 "squizlabs/php_codesniffer": "^4.0.1",
                 "symfony/yaml": "^5.4.0 || ^6.4.18 || ^7.4.0 || ^8.1.0"
+            },
+            "conflict": {
+                "phpstan/phpstan": ">=2.4.0"
             },
             "require-dev": {
                 "andersundsehr/grumphp-fractor-task": "dev-main as 12.0.0",
@@ -6472,9 +6475,9 @@
             ],
             "support": {
                 "issues": "https://github.com/andersundsehr/grumphp-config/issues",
-                "source": "https://github.com/andersundsehr/grumphp-config/tree/12.0.0"
+                "source": "https://github.com/andersundsehr/grumphp-config/tree/12.1.1"
             },
-            "time": "2026-11-25T14:40:52+00:00"
+            "time": "2026-12-04T12:44:28+00:00"
         },
         {
             "name": "pluswerk/grumphp-xliff-task",
@@ -6740,16 +6743,16 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.8.5",
+            "version": "2.9.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "bf2982e3e2b8dfbcb43e5589fa301431cb1e479e"
+                "reference": "8a06053cae42915224f9357566162ccb1076001a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/bf2982e3e2b8dfbcb43e5589fa301431cb1e479e",
-                "reference": "bf2982e3e2b8dfbcb43e5589fa301431cb1e479e",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/8a06053cae42915224f9357566162ccb1076001a",
+                "reference": "8a06053cae42915224f9357566162ccb1076001a",
                 "shasum": ""
             },
             "require": {
@@ -6785,7 +6788,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.8.5"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.2"
             },
             "funding": [
                 {
@@ -6793,7 +6796,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-14T23:24:35+00:00"
+            "time": "2026-11-24T23:34:02+00:00"
         },
         {
             "name": "revolt/event-loop",
@@ -7790,16 +7793,16 @@
         },
         {
             "name": "seld/jsonlint",
-            "version": "1.12.2",
+            "version": "1.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Seldaek/jsonlint.git",
-                "reference": "4882a0459c88772e4afa3a73ee81b7824490aa9c"
+                "reference": "fc858de620c8c84bcd0aa8ff55b0cc228878f652"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Seldaek/jsonlint/zipball/4882a0459c88772e4afa3a73ee81b7824490aa9c",
-                "reference": "4882a0459c88772e4afa3a73ee81b7824490aa9c",
+                "url": "https://api.github.com/repos/Seldaek/jsonlint/zipball/fc858de620c8c84bcd0aa8ff55b0cc228878f652",
+                "reference": "fc858de620c8c84bcd0aa8ff55b0cc228878f652",
                 "shasum": ""
             },
             "require": {
@@ -7838,19 +7841,15 @@
             ],
             "support": {
                 "issues": "https://github.com/Seldaek/jsonlint/issues",
-                "source": "https://github.com/Seldaek/jsonlint/tree/1.12.2"
+                "source": "https://github.com/Seldaek/jsonlint/tree/1.12.3"
             },
             "funding": [
                 {
                     "url": "https://github.com/Seldaek",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/seld/jsonlint",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-11-03T10:16:18+00:00"
+            "time": "2026-12-07T10:30:42+00:00"
         },
         {
             "name": "simonschaufi/pretty-xml",
